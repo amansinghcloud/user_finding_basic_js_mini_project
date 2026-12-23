@@ -48,7 +48,7 @@ Search-Users/
 Add your project screenshots here:
 
 ```md
-![Search Users Screenshot](screenshots/home.png)
+https://github.com/amansinghcloud/user_finding_basic_js_mini_project/blob/main/Screenshot%202026-12-23%20193129.png
 ```
 
 ## 📚 What I Learned

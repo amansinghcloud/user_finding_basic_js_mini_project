@@ -2,6 +2,9 @@
 
 A simple and interactive **User Search Application** built using HTML, CSS, JavaScript, and Tailwind CSS. Search users by name and view their profile cards with images and short descriptions.
 
+
+live link --->https://amansinghcloud.github.io/user_finding_basic_js_mini_project/
+
 ## ✨ Features
 
 - 🔎 Search users by name in real time.
